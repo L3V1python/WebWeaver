@@ -85,7 +85,7 @@ def banner():
        \_/\_/ |___|___/    \_/\_/ |___/_/ \_\_/ |___|_|_\ V1.0
             MADE BY: @proudtobegreek8 ON TIKTOK
                      @94yh ON DISCORD
-                      @COPYRIGHTED"""
+                          L3V1"""
     print(banner)
 
 def prompt():
